@@ -1,0 +1,68 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #e8f5e9, #bbdefb);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-card h2 {
+    text-align: center;
+    color: #0d6efd;
+    margin-bottom: 30px;
+}
+
+.login-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.login-card input[type="email"],
+.login-card input[type="password"] {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.login-card button {
+    padding: 12px;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.login-card button:hover {
+    background: #0b5ed7;
+}
+
+.login-card p {
+    text-align: center;
+}
+
+.login-card a {
+    color: #0d6efd;
+    text-decoration: none;
+}
+
+.login-card a:hover {
+    text-decoration: underline;
+}
